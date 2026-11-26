@@ -1,0 +1,18 @@
+# Local runtime
+chocker.log
+chocker-state.json
+*.log
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temp helpers
+_rebrand.py
+__pycache__/
+*.pyc
